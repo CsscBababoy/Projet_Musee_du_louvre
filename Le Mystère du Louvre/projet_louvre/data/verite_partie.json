@@ -1,0 +1,21 @@
+{
+    "coupable_principal": "V03",
+    "complice": null,
+    "type_affaire": "voleur_unique",
+    "innocente": null,
+    "vol_au_depart": 20600000,
+    "scores_de_base": {
+        "V01": 29,
+        "V02": 7,
+        "V03": 27,
+        "V04": 13,
+        "V05": 5,
+        "V06": 5,
+        "V07": 6,
+        "E01": 11,
+        "E02": 16,
+        "E03": 11,
+        "E04": 19,
+        "E05": 17
+    }
+}

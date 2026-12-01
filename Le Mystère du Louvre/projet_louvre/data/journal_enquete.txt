@@ -1,0 +1,5 @@
+[01/12/2026 09:11:34] Nouvelle enquête du Détective Bassirou.
+[01/12/2026 09:11:34] Chapitre 1 : découverte du vol des quatre bijoux.
+[01/12/2026 09:12:05] Chapitre 2 : scène inspectée, code de la salle des caméras trouvé.
+[01/12/2026 09:14:47] Chapitre 3 : 12 personne(s) interrogée(s).
+[01/12/2026 09:15:11] Chapitre 4 : analyse des indices et calcul des scores de suspicion.

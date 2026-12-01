@@ -1,0 +1,69 @@
+{
+    "detective": {
+        "nom": "Bassirou",
+        "chapitre": 5,
+        "score": 87,
+        "suspects_identifies": [
+            "V01",
+            "V02",
+            "V03",
+            "V04",
+            "V05",
+            "V06",
+            "V07"
+        ],
+        "indices_trouves": [
+            "I01",
+            "I03",
+            "I04",
+            "I05",
+            "I02",
+            "I06"
+        ],
+        "hypotheses": [
+            "Carmen Sandiego : très suspect — concentrez vos recherches.",
+            "Fantômas : quasiment innocenté.",
+            "Vautrin : quasiment innocenté.",
+            "Rocambole : quasiment innocenté.",
+            "Raffles : quasiment innocenté."
+        ]
+    },
+    "contexte": {
+        "interroges": [
+            "V01",
+            "V02",
+            "V03",
+            "V04",
+            "V05",
+            "V06",
+            "V07",
+            "E01",
+            "E02",
+            "E03",
+            "E04",
+            "E05"
+        ]
+    },
+    "verite": {
+        "coupable_principal": "V03",
+        "complice": null,
+        "type_affaire": "voleur_unique",
+        "innocente": null,
+        "vol_au_depart": 20600000,
+        "scores_de_base": {
+            "V01": 29,
+            "V02": 7,
+            "V03": 27,
+            "V04": 13,
+            "V05": 5,
+            "V06": 5,
+            "V07": 6,
+            "E01": 11,
+            "E02": 16,
+            "E03": 11,
+            "E04": 19,
+            "E05": 17
+        }
+    },
+    "sauvegarde_le": "01/12/2026 09:15:18"
+}
